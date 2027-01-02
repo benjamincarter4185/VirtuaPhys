@@ -1,0 +1,9 @@
+// Shows this folder at virtuaphys.com, with Cloudflare. There is nothing to build
+{
+  "name": "virtuaphys",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./" },
+  "routes": [{ "pattern": "virtuaphys.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

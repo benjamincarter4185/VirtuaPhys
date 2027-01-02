@@ -1,0 +1,9 @@
+# what is here, and is not part of the page
+.git
+.assetsignore
+.nojekyll
+CNAME
+README.md
+wrangler.jsonc
+.wrangler
+node_modules
